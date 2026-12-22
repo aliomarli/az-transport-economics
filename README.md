@@ -1,8 +1,9 @@
-# Azerbaijan Passenger Transport — Volume vs Fare Analysis
+# Azerbaijan Passenger Transport: Volume vs Fare Analysis
 
 Where does transport revenue growth actually come from: more passengers, or higher fares per passenger?
-Built on official statistics for six transport modes, 2019–2025.
+Built on official statistics for six transport modes, 2019-2025.
 
+[![tests](https://github.com/aliomarli/az-transport-economics/actions/workflows/tests.yml/badge.svg)](https://github.com/aliomarli/az-transport-economics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
@@ -17,7 +18,7 @@ Built on official statistics for six transport modes, 2019–2025.
 ## Dataset
 
 **Passenger transport statistics** from the State Statistical Committee of Azerbaijan
-- **42 rows** — 6 modes × 7 years (2019–2025)
+- **42 rows**: 6 modes x 7 years (2019-2025)
 - **Measures:** passengers carried, operator revenue, road passenger-kilometres
 - **Modes:** bus, metro, taxi, air, railway, sea
 - **Extra:** annual CPI inflation, for constant-price figures
@@ -171,25 +172,25 @@ Stated up front, because they decide what this dataset can and cannot answer.
 - **Income is operator revenue, not ticket prices.** It includes subsidised and contracted
   services. "Revenue per passenger" is a yield, not an observed fare.
 - **CPI series ends in 2024.** Constant-price figures stop there. Nothing is extrapolated.
-- **Sea transport is tiny** (18–28 thousand passengers a year) and its yield swings wildly.
+- **Sea transport is tiny** (18-28 thousand passengers a year) and its yield swings wildly.
   Kept in the data, excluded from the regression.
 
 ---
 
 ## Tech Stack
 
-- **Database:** SQLite (default, no server) or PostgreSQL, via SQLAlchemy — same portable schema
+- **Database:** SQLite (default, no server) or PostgreSQL, via SQLAlchemy, same portable schema
 - **Data processing:** pandas, NumPy, SQL views
 - **Statistics:** statsmodels (OLS with robust standard errors)
 - **Visualisation:** matplotlib, contrast-validated categorical palette
-- **Testing:** pytest — 27 tests, run on Python 3.10 and 3.12 in CI
+- **Testing:** pytest, 27 tests, run on Python 3.10 and 3.12 in CI
 
 ---
 
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/az-transport-economics.git
+git clone https://github.com/aliomarli/az-transport-economics.git
 cd az-transport-economics
 pip install -r requirements.txt
 
@@ -249,7 +250,7 @@ python -m src.pipeline
 
 ## Data Sources
 
-State Statistical Committee of the Republic of Azerbaijan — *Transport in Azerbaijan*
+State Statistical Committee of the Republic of Azerbaijan, *Transport in Azerbaijan*
 statistical yearbooks, [2024](https://www.stat.gov.az/menu/6/statistical_yearbooks/source/transport_2024.pdf)
 and [2026](https://www.stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf) editions.
 CPI from the World Bank annual series for Azerbaijan.
@@ -260,12 +261,13 @@ Full provenance per file: [`data/SOURCES.md`](data/SOURCES.md).
 
 ## Author
 
-**Ali Omarli** — transport and economic analysis, Baku
+**Ali Omarli**
+Business and Data Analyst, Baku
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+LinkedIn: [linkedin.com/in/ali-omarli](https://www.linkedin.com/in/ali-omarli/)
+Email: [alikomarov10@gmail.com](mailto:alikomarov10@gmail.com)
 
-I work on exactly this question day to day — whether a revenue line is moving because of
+I work on exactly this question day to day, whether a revenue line is moving because of
 ridership or because of tariffs. That work uses data I cannot publish, so this repository
 runs the same method on figures anyone can download and check.
 
@@ -273,5 +275,5 @@ runs the same method on figures anyone can download and check.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). The underlying statistics are published by the State Statistical
+MIT. See [LICENSE](LICENSE). The underlying statistics are published by the State Statistical
 Committee of the Republic of Azerbaijan and should be cited as such.
