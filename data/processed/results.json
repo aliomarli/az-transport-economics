@@ -1,0 +1,92 @@
+{
+  "years": [
+    2019,
+    2025
+  ],
+  "n_fact_rows": 42,
+  "sql_matches_python": true,
+  "total_passengers_2019_m": 2056.516,
+  "total_passengers_last_m": 2215.06,
+  "trough_year": 2020,
+  "decomposition": [
+    {
+      "mode": "road",
+      "revenue_0": 850160,
+      "revenue_1": 1333906,
+      "volume_effect": 75273.69934118586,
+      "price_effect": 375247.63943145337,
+      "interaction": 33224.661227360666,
+      "revenue_change": 483746,
+      "pct_change": 56.900583419591605
+    },
+    {
+      "mode": "bus",
+      "revenue_0": 643571,
+      "revenue_1": 1016455,
+      "volume_effect": 51161.48577236823,
+      "price_effect": 298030.2266617087,
+      "interaction": 23692.287565923085,
+      "revenue_change": 372884,
+      "pct_change": 57.939838805664024
+    },
+    {
+      "mode": "air",
+      "revenue_0": 1018198,
+      "revenue_1": 1236736,
+      "volume_effect": 549013.5665680473,
+      "price_effect": -214705.8942815953,
+      "interaction": -115769.6722864519,
+      "revenue_change": 218538,
+      "pct_change": 21.463212459659122
+    },
+    {
+      "mode": "taxi",
+      "revenue_0": 206589,
+      "revenue_1": 317451,
+      "volume_effect": 63548.82582448918,
+      "price_effect": 36182.94220704621,
+      "interaction": 11130.231968464619,
+      "revenue_change": 110862,
+      "pct_change": 53.6630701537836
+    },
+    {
+      "mode": "metro",
+      "revenue_0": 68917,
+      "revenue_1": 116461,
+      "volume_effect": -2877.4380561259413,
+      "price_effect": 52618.37214285715,
+      "interaction": -2196.934086731202,
+      "revenue_change": 47544,
+      "pct_change": 68.987332588476
+    },
+    {
+      "mode": "railway",
+      "revenue_0": 16600,
+      "revenue_1": 16678,
+      "volume_effect": 27668.103896103898,
+      "price_effect": -10345.95305347229,
+      "interaction": -17244.150842631607,
+      "revenue_change": 78,
+      "pct_change": 0.46987951807228917
+    },
+    {
+      "mode": "sea",
+      "revenue_0": 2284,
+      "revenue_1": 265,
+      "volume_effect": 415.27272727272725,
+      "price_effect": -2059.7692307692305,
+      "interaction": -374.5034965034965,
+      "revenue_change": -2019,
+      "pct_change": -88.39754816112084
+    }
+  ],
+  "regression": {
+    "n": 15,
+    "coef": -0.24931037884892823,
+    "std_err": 0.1643862246022182,
+    "p_value": 0.1293642774076195,
+    "ci_low": -0.5715014586237881,
+    "ci_high": 0.0728807009259316,
+    "r_squared": 0.3831762581296215
+  }
+}
